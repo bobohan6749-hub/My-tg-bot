@@ -1,4 +1,3 @@
-cat << 'EOF' > bot.py
 import logging
 import re
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
@@ -510,5 +509,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-EOF
-python bot.py
